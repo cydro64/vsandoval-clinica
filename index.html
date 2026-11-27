@@ -164,17 +164,13 @@
           <h3>1. Completa la ficha de admisión</h3>
           <p>Algunos antecedentes básicos para cuidar el encuadre antes del primer encuentro. La ficha no reemplaza la atención clínica ni constituye evaluación de urgencia.</p>
         </div>
-        <!-- La ficha se abre en otra pestaña porque el formulario pide iniciar sesión en Google, y eso no funciona
-             incrustado. Cuando deje de pedirlo (Google Forms > Configuración > Respuestas), reemplazar esta
-             tarjeta por:  <div class="incrustado incrustado-ficha"><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf6hC6CWQ6fq-r6JXOt7j-0N-e-wtP88ROdKiU1FB_a_tQIJQ/viewform?embedded=true" title="Ficha de admisión" loading="lazy"></iframe></div> -->
-        <div class="tile tile-ancho ficha-tarjeta">
-          <div>
-            <h3>Formulario de admisión</h3>
-            <p>Toma unos minutos. Se abre en otra pestaña; al enviarlo, vuelve aquí para elegir tu hora.</p>
-          </div>
-          <a class="btn btn-contorno" href="https://forms.gle/F1bVYEauxSLdY1Mb9" target="_blank" rel="noopener noreferrer">
-            <span class="btn-logo"><svg aria-hidden="true"><use href="#i-forms" /></svg></span>Abrir la ficha
-          </a>
+        <!-- Formulario de admisión v0.2 (creado 17-11, caminos probados por Victor 27-11). Ya no pide iniciar sesión
+             en Google, así que va incrustado; el enlace de abajo lo abre en otra pestaña si no se ve bien. -->
+        <div class="incrustado incrustado-ficha">
+          <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeyy3KheMdnYlMxHr5uzKzlRDWCvdw58P63-Tg0hFO2qdr_9g/viewform?embedded=true" title="Ficha de admisión" loading="lazy"></iframe>
+        </div>
+        <div class="flujo-pie">
+          <a class="enlace" href="https://docs.google.com/forms/d/e/1FAIpQLSeyy3KheMdnYlMxHr5uzKzlRDWCvdw58P63-Tg0hFO2qdr_9g/viewform" target="_blank" rel="noopener noreferrer">¿No se ve bien? Abrir la ficha en otra pestaña<svg aria-hidden="true"><use href="#i-flecha" /></svg></a>
         </div>
 
         <div class="flujo-texto agendar-sub">
@@ -315,7 +311,7 @@
         <a class="pie-enlace" href="https://wa.me/56976449957" target="_blank" rel="noopener noreferrer"><svg class="logo-whatsapp" aria-hidden="true"><use href="#i-whatsapp" /></svg>WhatsApp</a>
       </div>
     </div>
-    <p class="marco pie-copy">© <span data-anio>2026</span> Víctor Sandoval · Todos los derechos reservados.</p>
+    <p class="marco pie-copy">© <span data-anio>2026</span> Víctor Sandoval · Todos los derechos reservados. · <a href="privacidad.html">Privacidad y datos</a></p>
   </footer>
 
   <!-- Ventanita de condiciones: aparece al llegar a la agenda, una vez por visita -->
